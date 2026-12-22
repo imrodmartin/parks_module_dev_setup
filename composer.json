@@ -1,0 +1,18 @@
+{
+    "name": "imrodmartin/parks_module_dev_setup",
+    "description": "Setup recipe for the Acquia Drupal 12 Module Development course. Adds the Parks content model, demo content and Parks Theme to a fresh Drupal 12 site.",
+    "type": "drupal-recipe",
+    "keywords": ["Drupal", "recipe", "module development", "training"],
+    "license": "GPL-2.0-or-later",
+    "homepage": "https://github.com/imrodmartin/parks_module_dev_setup",
+    "support": {
+        "issues": "https://github.com/imrodmartin/parks_module_dev_setup/issues",
+        "source": "https://github.com/imrodmartin/parks_module_dev_setup"
+    },
+    "require": {
+        "drupal/core": "^12",
+        "imrodmartin/parks_content_model": "^1.0",
+        "imrodmartin/parks_demo_content": "^1.0",
+        "imrodmartin/parks_theme_setup": "^1.2"
+    }
+}

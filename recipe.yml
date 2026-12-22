@@ -1,0 +1,19 @@
+name: 'Parks Module Development Setup'
+description: 'Builds the Parks & Recreation site from the Drupal Site Building course, so the Module Development course can start on a fresh Drupal 12 site. Adds the content model, the demo content and Parks Theme.'
+type: 'Site'
+
+recipes:
+  # Order matters: content can only be imported into a content model that
+  # exists. Each of these skips what is already on the site.
+  - parks_content_model
+  - parks_demo_content
+  - parks_theme_setup
+
+install:
+  # RSVP List depends on both. The Standard profile already has them.
+  - node
+  - block
+
+config:
+  # Never overwrite config that is already on the site.
+  strict: false
